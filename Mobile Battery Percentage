@@ -1,0 +1,19 @@
+#include <stdio.h>
+
+int main() {
+    int battery;
+
+    printf("Enter Battery Percentage: ");
+    scanf("%d", &battery);
+
+    if (battery >= 80 && battery <= 100)
+        printf("Battery High");
+    else if (battery >= 30 && battery < 80)
+        printf("Battery Medium");
+    else if (battery >= 0 && battery < 30)
+        printf("Low Battery");
+    else
+        printf("Invalid Percentage");
+
+    return 0;
+}
